@@ -1,0 +1,107 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Times New Roman', Times, serif;
+    box-sizing: border-box;
+}
+.navbar {
+    background: #2c3e50;
+    color: #ffffff;
+    padding: 20px 5%;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.brand-logo {
+    width: 2rem;
+}
+.brand{
+    display: flex;
+    align-items: center;
+    gap: 15px ;
+}
+.brand-name {
+    font-weight: bold;
+}
+.navlinks {
+    display: flex;
+    gap: 25px;
+
+}
+.navlinks, a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: color 0.3s ease-in;
+}
+.navlinks a:hover {
+    color: #3498db;
+}
+.hero {
+
+    background: linear-gradient(rgba(0, 0, 0, 0.5),rgba(0, 0, 0, 0.5)),url('../img/SCHOOL.png');
+    height : 70vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center  ;
+}    
+.hero-content h1 {
+    color: #ffffff;
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+.hero-content p {
+    color: #eee;
+    margin-bottom: 25px;
+}
+.hero-content a {
+    background: #3498db;
+    color: #ffffff;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-size: 1.2rem;
+    border-radius: 5px;
+    transition: background 0.3s ease-in;
+}
+.hero-btn {
+    background: #3498db;
+    color: #ffffff;
+    padding: 12px 30px;
+    border: 0px;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+.info-columns {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 30px;
+    padding: 60px 5%;
+}
+.column{
+    border: 1px solid #ddd;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    width: 500px;
+    transition: transform 0.3s ease-in-out;
+}
+.column :hover {
+    transform: scale(1.05);
+}
+.footer {
+    background: #2c3e50;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px 5%;
+    margin-top: 40px;
+}
